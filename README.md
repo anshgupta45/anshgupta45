@@ -1,23 +1,11 @@
 <img src="./assets/roles-banner.svg" width="100%" alt="Ansh Gupta. Python Developer, AI Engineer, Backend Developer, Software Developer. An animated snake writes each role on a pixel grid." />
 
-I build backends and REST APIs with Python, and I work on automation that takes repetitive tasks off people's hands. Alongside that, I'm exploring AI, from machine learning basics to LLM apps with RAG and LangChain.
+**Hey, I'm Ansh.** 👋 I build backends and APIs in Python, and if a task is boring enough to repeat, I'd rather automate it. These days I'm also exploring AI: LLMs, RAG, LangChain, and whatever I can build with them.
 
-### Skills
+<img src="./assets/toolbox.svg" width="100%" alt="I build with Python, Django, FastAPI, REST APIs, MySQL and PostgreSQL. I'm handy with Docker, DuckDB, Linux, Git, C++ and JavaScript. I'm exploring AI and ML, LLMs, RAG, LangChain, the Gemini API and Rust." />
 
-| Area | Tools and concepts |
-| :--- | :--- |
-| **Backend** | Python, Django, FastAPI, REST APIs |
-| **Automation** | Scripts and workflows that replace manual work |
-| **Databases** | SQL, MySQL, PostgreSQL |
-| **Exploring in AI** | Machine learning, LLMs, RAG, LangChain, Gemini API |
-| **Familiar with** | Docker, DuckDB, Git, Linux |
-| **Other languages** | C++, JavaScript, and learning Rust |
+**Something I made:**
 
-### Featured project
+<a href="https://github.com/anshgupta45/DesignToWeb"><img src="./assets/designtoweb-card.svg" width="100%" alt="DesignToWeb: give it a website screenshot, get HTML and CSS you can edit and refine. Built with FastAPI, Express and the Gemini API." /></a>
 
-**[DesignToWeb](https://github.com/anshgupta45/DesignToWeb)** turns a screenshot of a website into HTML and CSS that you can preview, edit and refine with plain-text instructions.\
-Built with FastAPI, Express and the Gemini API.
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/ansh-gupta-a13a38296)
+Want to talk Python, automation or AI? [Say hi on LinkedIn](https://www.linkedin.com/in/ansh-gupta-a13a38296).
