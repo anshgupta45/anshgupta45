@@ -2,23 +2,24 @@
 
 <h3 align="center">I build backends, automate the boring work, and explore what AI can do.</h3>
 
-<p align="center">Python Developer · Backend Developer · AI Enthusiast</p>
+<p align="center">Software Developer · Python and Backend · Exploring AI</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ansh-gupta-a13a38296"><img src="https://img.shields.io/badge/Open_to_freelance_projects-2EA043?style=for-the-badge" alt="Open to freelance projects" /></a>
-  <a href="https://www.linkedin.com/in/ansh-gupta-a13a38296"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge" alt="Message me on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ansh-gupta-a13a38296"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 ## 💼 Freelance work
 
-I take on all kinds of software projects, small or big:
+From a small script to a full product, I can build it:
 
-- **Web apps and backends** with Django or FastAPI
-- **REST APIs** and database work
+- **Web apps** and websites
+- **Mobile apps**
+- **Backends, REST APIs** and databases
 - **Automation** for repetitive, manual tasks
 - **AI-powered tools** built on LLMs
 
-Have something else in mind? [Tell me about it](https://www.linkedin.com/in/ansh-gupta-a13a38296).
+Have an idea? **[Tell me about your project](https://www.linkedin.com/in/ansh-gupta-a13a38296)**.
 
 ## 🛠️ Tech stack
 
@@ -34,6 +35,7 @@ Have something else in mind? [Tell me about it](https://www.linkedin.com/in/ansh
 
 ## 🚀 Projects
 
-**[DesignToWeb](https://github.com/anshgupta45/DesignToWeb)**: turns a screenshot of a website into HTML/CSS you can preview, edit and refine with plain-text instructions. Built with FastAPI, Express and the Gemini API.
-
-**[Programming Assessment](https://github.com/anshgupta45/GlobalTrend_programming_Assessment)**: ten solved problems in C++ covering linked lists, binary trees, sliding window and arrays.
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[DesignToWeb](https://github.com/anshgupta45/DesignToWeb)** | Turns a screenshot of a website into HTML/CSS you can preview, edit and refine | FastAPI, Express, Gemini API |
+| **[Programming Assessment](https://github.com/anshgupta45/GlobalTrend_programming_Assessment)** | Ten solved problems on linked lists, binary trees, sliding window and arrays | C++ |
