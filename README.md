@@ -1,17 +1,17 @@
-<img src="./assets/profile-banner.svg" width="100%" alt="Ansh Gupta, Python Developer. Backend, REST APIs, automation and AI." />
+<img src="./assets/roles-banner.svg" width="100%" alt="Ansh Gupta. Python Developer, AI Engineer, Backend Developer, Software Developer. An animated snake writes each role on a pixel grid." />
 
-I'm a Python developer who builds backends, REST APIs and automation that takes repetitive work off people's hands. I'm also exploring AI, mainly LLMs and RAG.
+I build backends and REST APIs with Python, and I work on automation that takes repetitive tasks off people's hands. Alongside that, I'm exploring AI, from machine learning basics to LLM apps with RAG and LangChain.
 
 ### Skills
 
-| Area | Tools |
+| Area | Tools and concepts |
 | :--- | :--- |
-| **Languages** | Python, C++, JavaScript, SQL |
-| **Backend** | Django, FastAPI, REST APIs |
-| **Databases** | MySQL, PostgreSQL, DuckDB |
-| **AI** | LLMs, RAG, LangChain, machine learning |
-| **Tools** | Docker, Git, Linux |
-| **Learning now** | Rust |
+| **Backend** | Python, Django, FastAPI, REST APIs |
+| **Automation** | Scripts and workflows that replace manual work |
+| **Databases** | SQL, MySQL, PostgreSQL |
+| **Exploring in AI** | Machine learning, LLMs, RAG, LangChain, Gemini API |
+| **Familiar with** | Docker, DuckDB, Git, Linux |
+| **Other languages** | C++, JavaScript, and learning Rust |
 
 ### Featured project
 
