@@ -1,15 +1,15 @@
 # Hi, I'm Ansh Gupta 👋
 
-**Software Developer | Python, C++ | AI, ML & Automation**
+**Python Developer | Django & Backend | Interested in AI**
 
-I build backend services, AI-powered tools and automation that takes over repetitive work.
+I build backends with Python and Django, and I enjoy exploring AI and automating repetitive work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ansh-gupta-a13a38296)
 
 ## 💡 What I work with
 
+- **Backend:** web apps and REST APIs with Python, Django and FastAPI
 - **AI:** LLM apps, retrieval-augmented generation (RAG) and machine learning
-- **Backend:** REST APIs with Python and Node.js
 - **Databases:** SQL, MySQL and PostgreSQL
 - **Automation:** scripts and workflows that replace manual steps
 
@@ -32,6 +32,7 @@ I build backend services, AI-powered tools and automation that takes over repeti
 
 **Backend and databases**
 
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
