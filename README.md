@@ -1,4 +1,4 @@
-<img src="./assets/roles-banner.svg" width="100%" alt="Ansh Gupta. Python Developer, AI Engineer, Backend Developer, Software Developer. An animated snake writes each role on a pixel grid." />
+<img src="./assets/roles-banner.svg" width="100%" alt="Ansh Gupta. Python Developer, AI Enthusiast, Backend Developer, Software Developer. An animated snake writes each role on a pixel grid." />
 
 **Hey, I'm Ansh.** 👋 I build backends and APIs in Python, and if a task is boring enough to repeat, I'd rather automate it. These days I'm also exploring AI: LLMs, RAG, LangChain, and whatever I can build with them.
 
