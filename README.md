@@ -1,20 +1,19 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Ansh Gupta, Python Developer. Django, backend, AI and automation." />
+  <img src="./assets/hero.svg" width="100%" alt="A python slithers across a grid and lights up the name Ansh Gupta. Python Developer: Django, backend and a soft spot for AI." />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ansh-gupta-a13a38296"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="https://github.com/anshgupta45?tab=repositories"><img src="https://img.shields.io/badge/See_my_code-0F3325?style=for-the-badge&logo=github&logoColor=white" alt="See my code" /></a>
+  <a href="https://github.com/anshgupta45?tab=repositories"><img src="https://img.shields.io/badge/See_my_code-17223A?style=for-the-badge&logo=github&logoColor=white" alt="See my code" /></a>
 </p>
 
-## 👨‍💻 About me
+## ⚙️ How I like to work
 
-- 🐍 I build backends and REST APIs with **Python**, **Django** and **FastAPI**
-- 🤖 I'm into **AI**: LLM apps, RAG and machine learning
-- 🗄️ I work with **SQL**, **MySQL** and **PostgreSQL**
-- ⚡ If a task is boring and repetitive, I'd rather **automate** it
+<img src="./assets/machine.svg" width="100%" alt="Boring work such as copy-paste and manual reports goes into a machine called automate and comes out done." />
 
-## 🛠️ Tech stack
+I build backends and REST APIs with **Python**, **Django** and **FastAPI**, and store the data in **MySQL** or **PostgreSQL**. Outside of that I'm exploring **LLMs**, **RAG** and **machine learning**.
+
+## 🧰 In my toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,django,fastapi,cpp,js,nodejs,express&theme=dark" alt="Python, Django, FastAPI, C++, JavaScript, Node.js, Express" />
@@ -22,7 +21,7 @@
   <img src="https://skillicons.dev/icons?i=mysql,postgres,html,git,github,linux&theme=dark" alt="MySQL, PostgreSQL, HTML, Git, GitHub, Linux" />
 </p>
 
-## 🚀 Featured project
+## 🚀 Something I built
 
 <a href="https://github.com/anshgupta45/DesignToWeb">
   <img src="./assets/designtoweb.svg" width="100%" alt="DesignToWeb: turns a website screenshot into editable HTML and CSS with AI. Built with FastAPI, Express and the Gemini API." />
