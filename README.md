@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-3d.svg" width="100%" alt="A 3D python slithers past the name Ansh Gupta. Python Developer: REST APIs, AI and automation." />
+  <img src="./assets/hero-grid-3d.svg" width="100%" alt="A 3D python crawls across a floor of colourful 3D blocks under the name Ansh Gupta. Python Developer: REST APIs, AI and automation." />
 </p>
 
 <p align="center">
